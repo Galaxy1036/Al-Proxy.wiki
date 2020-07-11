@@ -8,6 +8,7 @@ Packet use the following format, numeric values are little endian encoded
 | Raw bytes| Packet size | Raw packet data, might be encrypted |
 
 # Encryption
+A few packet such as UserCredentialsMessage_0004 & ZoneServiceLogin are actually encrypted by the game.
 The game actually use RSA as encryption, public server key is stored as DER format in the main game .pak archive (`android000.png`). The key is 2048 bits long. They use PKCS1_v1_5 instead of PKCS1_OAEP, no idea why.
 
 # Packet content
